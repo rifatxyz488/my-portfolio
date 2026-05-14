@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>রিফাত | পার্সনাল পোর্টফোলিও</title>
+    <style>
+        /* মূল ডিজাইন ও কালার স্কিম */
+        :root {
+            --primary-color: #25D366; /* WhatsApp Green */
+            --dark-bg: #111;
+            --card-bg: #1e1e1e;
+            --text-color: #fff;
+            --accent-color: #00d4ff;
+        }
+
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+
+        body {
+            background-color: var(--dark-bg);
+            color: var(--text-color);
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        /* হিরো বা হোম সেকশন */
+        header {
+            height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            text-align: center;
+            background: linear-gradient(rgba(0,0,0,0.8), rgba(0,0,0,0.8)), url('https://images.unsplash.com/photo-1550745165-9bc0b252726f?auto=format&fit=crop&w=1350&q=80');
+            background-size: cover;
+            background-position: center;
+            padding: 20px;
+        }
+
+        .profile-title {
+            font-size: 3rem;
+            margin-bottom: 10px;
+            color: var(--accent-color);
+            animation: fadeInUp 1s ease-out; /* এনিমেশন */
+        }
+
+        .profile-subtitle {
+            font-size: 1.2rem;
+            margin-bottom: 30px;
+            color: #ccc;
+            animation: fadeInUp 1.2s ease-out; /* এনিমেশন */
+        }
+
+        .container {
+            max-width: 900px;
+            margin: 50px auto;
+            padding: 0 20px;
+        }
+
+        .section {
+            margin-bottom: 30px;
+            background: var(--card-bg);
+            padding: 30px;
+            border-radius: 15px;
+            border-left: 5px solid var(--accent-color);
+            animation: fadeInUp 1.5s ease-out; /* এনিমেশন */
+            transition: 0.3s;
+        }
+
+        .section:hover {
+            transform: translateY(-5px);
+            border-left: 5px solid #ff4b2b;
+        }
+
+        h2 {
+            margin-bottom: 20px;
+            font-size: 1.8rem;
+            color: var(--accent-color);
+        }
+
+        /* হোয়াটসঅ্যাপ সেকশন */
+        .whatsapp-section {
+            text-align: center;
+            background: #075e54;
+            color: white;
+            padding: 40px;
+            border-radius: 15px;
+            margin-top: 30px;
+        }
+
+        .wa-button {
+            display: inline-flex;
+            align-items: center;
+            background-color: var(--primary-color);
+            color: white;
+            padding: 15px 30px;
+            text-decoration: none;
+            border-radius: 50px;
+            font-weight: bold;
+            font-size: 1.2rem;
+            margin-top: 20px;
+            animation: pulse 2s infinite ease-in-out; /* পালস এনিমেশন */
+            transition: 0.3s;
+        }
+
+        .wa-button:hover {
+            background-color: #128C7E;
+            transform: scale(1.1) !important;
+            box-shadow: 0 10px 20px rgba(37, 211, 102, 0.3);
+        }
+
+        .wa-button img {
+            margin-right: 10px;
+            width: 25px;
+            filter: brightness(0) invert(1);
+        }
+
+        footer {
+            text-align: center;
+            padding: 30px;
+            font-size: 0.9rem;
+            color: #777;
+        }
+
+        /* এনিমেশন কী-ফ্রেমসমূহ */
+        @keyframes fadeInUp {
+            from {
+                opacity: 0;
+                transform: translateY(30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @keyframes pulse {
+            0% { transform: scale(1); }
+            50% { transform: scale(1.05); }
+            100% { transform: scale(1); }
+        }
+
+        /* মোবাইল রেসপনসিভ */
+        @media (max-width: 600px) {
+            .profile-title { font-size: 2.2rem; }
+            .section { padding: 20px; }
+        }
+    </style>
+</head>
+<body>
+
+    <!-- হোম সেকশন -->
+    <header>
+        <h1 class="profile-title">আমি রিফাত</h1>
+        <p class="profile-subtitle">ICT শিক্ষার্থী | ডেভেলপার | গেমিং উৎসাহী</p>
+        <a href="#contact" class="wa-button">সরাসরি কথা বলুন</a>
+    </header>
+
+    <div class="container">
+        <!-- আমার সম্পর্কে -->
+        <section class="section">
+            <h2>আমার সম্পর্কে</h2>
+            <p>আমি রিফাত, একজন ICT শিক্ষার্থী। আমি বর্তমানে মোবাইল দিয়ে প্রোগ্রামিং এবং ওয়েব ডেভেলপমেন্ট শিখছি। আমার লক্ষ্য ভবিষ্যতে একজন দক্ষ সফটওয়্যার ডেভেলপার হওয়া।</p>
+        </section>
+
+        <!-- দক্ষতা সেকশন -->
+        <section class="section">
+            <h2>আমার দক্ষতাসমূহ</h2>
+            <ul style="padding-left: 20px;">
+                <li>HTML5 এবং CSS3 (Web Design)</li>
+                <li>C Programming</li>
+                <li>ICT Problem Solving</li>
+                <li>Gaming Brand Management</li>
+            </ul>
+        </section>
+
+        <!-- যোগাযোগ সেকশন (WhatsApp) -->
+        <section id="contact" class="whatsapp-section">
+            <h2>সরাসরি যোগাযোগ করুন</h2>
+            <p>আপনার কোনো প্রশ্ন থাকলে নিচে ক্লিক করে আমাকে মেসেজ দিন।</p>
+            
+            <a href="https://wa.me/8801950266833" target="_blank" class="wa-button">
+                <img src="https://upload.wikimedia.org/wikipedia/commons/6/6b/WhatsApp.svg" alt="WA">
+                WhatsApp এ মেসেজ দিন
+            </a>
+            
+            <p style="margin-top: 15px; font-size: 0.9rem; opacity: 0.8;">নম্বর: 01950266833</p>
+        </section>
+    </div>
+
+    <!-- ফুটার -->
+    <footer>
+        <p>&copy; 2026 রিফাত | Way4Booyah</p>
+    </footer>
+
+</body>
+</html>
